@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Bhavani 👋
+🎯 Frontend developer |Html Developer | UI Full-Stack Developer | React | Node.js | MongoDB
+📍 Hyderabad, Telangana
 
-<!--
-**Bhavani342/Bhavani342** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tech Stack
+React • TypeScript • Node.js • Express • MongoDB • MySQL 
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Live Projects
+• [Ecommerce App](https://ecommerce-react-three-pearl.vercel.app)
+• [Food Delivery App](https://food-delivery-gold-xi.vercel.app)
+
+## 📫 Connect
+[LinkedIn] (https://linkedin.com/in/bhavani-choudaboina)
+• bhavanichoudaboina95@gmail.com
