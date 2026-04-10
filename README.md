@@ -2,6 +2,9 @@
 🎯 Frontend developer |Html Developer | UI Full-Stack Developer | React | Node.js | MongoDB
 📍 Hyderabad, Telangana
 
+## 📫 Portfolio
+https://bhavani342.github.io/portfolio/
+
 ## 🛠️ Tech Stack
 React • TypeScript • Node.js • Express • MongoDB • MySQL 
 
