@@ -6,7 +6,7 @@
 https://bhavani342.github.io/portfolio/
 
 ## 🛠️ Tech Stack
-React • TypeScript • Node.js • Express • MongoDB • MySQL 
+React • TypeScript• Html5 • CSS3 • Javascript• Bootstrap • Node.js • Express.js • MongoDB • MySQL 
 
 
 ## 🚀 Live Projects
